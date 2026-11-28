@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Publications · Your Name</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a class="site-name" href="index.html">Your Name</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="research.html">Research</a>
+        <a href="publications.html">Publications</a>
+        <a href="cv.html">CV</a>
+        <button id="theme-toggle" aria-label="Switch light/dark mode">🌙</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1 class="page-title">Publications</h1>
+    <p class="muted">
+      See also my <a href="https://scholar.google.com/">Google Scholar</a> profile.
+    </p>
+
+    <h2>Journal Articles</h2>
+
+    <!-- Copy this whole <div class="pub"> block for each paper.
+         Wrap your own name in <span class="me">…</span> to bold it. -->
+    <div class="pub">
+      <div class="pub-title">Title of Your Paper Goes Here</div>
+      <div class="pub-authors"><span class="me">Your Name</span>, Coauthor A, Coauthor B</div>
+      <div class="pub-venue"><em>Journal Name</em>, 2025</div>
+      <div class="pub-links">
+        <a href="#">PDF</a>
+        <a href="#">DOI</a>
+        <a href="#">Code</a>
+      </div>
+    </div>
+
+    <div class="pub">
+      <div class="pub-title">Another Paper Title</div>
+      <div class="pub-authors">Coauthor A, <span class="me">Your Name</span></div>
+      <div class="pub-venue"><em>Journal Name</em>, 2024</div>
+      <div class="pub-links">
+        <a href="#">PDF</a>
+        <a href="#">DOI</a>
+      </div>
+    </div>
+
+    <h2>Conference Papers &amp; Presentations</h2>
+
+    <div class="pub">
+      <div class="pub-title">Conference Talk or Poster Title</div>
+      <div class="pub-authors"><span class="me">Your Name</span>, Coauthor A</div>
+      <div class="pub-venue"><em>Conference Name</em>, City, 2024</div>
+      <div class="pub-links">
+        <a href="#">Slides</a>
+        <a href="#">Poster</a>
+      </div>
+    </div>
+
+    <h2>Preprints &amp; In Progress</h2>
+
+    <div class="pub">
+      <div class="pub-title">Working Paper Title</div>
+      <div class="pub-authors"><span class="me">Your Name</span>, Coauthor B</div>
+      <div class="pub-venue">Under review / In preparation</div>
+    </div>
+  </main>
+
+  <footer>© <span id="year"></span> Your Name</footer>
+  <script src="script.js"></script>
+</body>
+</html>

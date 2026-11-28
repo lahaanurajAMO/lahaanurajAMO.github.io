@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV · Your Name</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a class="site-name" href="index.html">Your Name</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="research.html">Research</a>
+        <a href="publications.html">Publications</a>
+        <a href="cv.html">CV</a>
+        <button id="theme-toggle" aria-label="Switch light/dark mode">🌙</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1 class="page-title">Curriculum Vitae</h1>
+    <p class="muted">Highlights are below. The full CV is available as a PDF.</p>
+    <!-- Put your CV PDF in a "files" folder and keep this name, or update the link -->
+    <p><a class="button" href="files/cv.pdf">Download full CV (PDF)</a></p>
+
+    <h2>Experience</h2>
+
+    <div class="entry">
+      <div class="entry-top">
+        <h3>Research Assistant, Name of Lab</h3>
+        <span class="entry-date">2024 – present</span>
+      </div>
+      <p>University Name · One line about what you do there</p>
+    </div>
+
+    <div class="entry">
+      <div class="entry-top">
+        <h3>Teaching Assistant, Course Name</h3>
+        <span class="entry-date">2023 – 2024</span>
+      </div>
+      <p>University Name · Led weekly sections for ~40 students</p>
+    </div>
+
+    <h2>Awards &amp; Funding</h2>
+
+    <div class="entry">
+      <div class="entry-top">
+        <h3>Name of Fellowship or Award</h3>
+        <span class="entry-date">2025</span>
+      </div>
+      <p>Awarding organization</p>
+    </div>
+
+    <h2>Skills</h2>
+    <div class="tags">
+      <span class="tag">Python</span>
+      <span class="tag">R</span>
+      <span class="tag">Statistical analysis</span>
+      <span class="tag">LaTeX</span>
+      <span class="tag">Your skill</span>
+    </div>
+  </main>
+
+  <footer>© <span id="year"></span> Your Name</footer>
+  <script src="script.js"></script>
+</body>
+</html>
